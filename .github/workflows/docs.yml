@@ -3,7 +3,7 @@ name: Documentation
 on:
   push:
     branches:
-    - master
+    - main
 
 jobs:
   build:
@@ -12,7 +12,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v1
-    - uses: nikeee/docfx-action@master
+    - uses: nikeee/docfx-action@main
       name: Build Documentation
       with:
         args: docfx.json
